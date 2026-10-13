@@ -1,0 +1,28 @@
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- IDEs ----
+.idea/
+*.iml
+.vscode/
+.bolt/
+
+# ---- Backend (Gradle / Spring Boot) ----
+payLens-BE/.gradle/
+payLens-BE/build/
+payLens-BE/out/
+payLens-BE/bin/
+payLens-BE/*.log
+
+# ---- Frontend (Angular) ----
+payLens-FE/node_modules/
+payLens-FE/dist/
+payLens-FE/.angular/
+payLens-FE/coverage/
+payLens-FE/.env
+
+# ---- Misc ----
+*.log
+*.tmp
+
