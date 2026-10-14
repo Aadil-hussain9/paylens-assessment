@@ -35,14 +35,14 @@ Backend layering follows Controller -> Service -> Repository -> Domain.
 - Deterministic rule-based salary Q&A over existing analytics data
 
 ## Screenshots (Frontend)
-Add your final screenshots here before submission:
+final screenshots here:
 - `docs/screenshots/dashboard.png`
 - `docs/screenshots/employees.png`
 - `docs/screenshots/compensation.png`
 - `docs/screenshots/analytics.png`
 - `docs/screenshots/ask.png`
 
-You can also embed them directly:
+directly:
 
 ```markdown
 ![Dashboard](docs/screenshots/dashboard.png)
