@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --color-primary: #1d4ed8;
+  --color-primary-dark: #1e3a8a;
+  --color-primary-light: #60a5fa;
+  --color-primary-lighter: #dbeafe;
+  --color-accent: #7c3aed;
+  --color-accent-soft: #ede9fe;
+
+  --color-bg: #f3f7ff;
+  --color-bg-gradient: radial-gradient(circle at 15% -10%, #dbeafe 0%, rgba(219, 234, 254, 0) 35%),
+    radial-gradient(circle at 85% 110%, #ede9fe 0%, rgba(237, 233, 254, 0) 40%),
+    #f3f7ff;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f8fbff;
+  --color-border: #dbe6f5;
+
+  --color-text: #0f172a;
+  --color-text-secondary: #475569;
+  --color-text-muted: #94a3b8;
+
+  --color-success: #16a34a;
+  --color-warning: #f59e0b;
+  --color-error: #dc2626;
+
+  --shadow-soft: 0 10px 24px rgba(30, 58, 138, 0.08);
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--color-text);
+  background: var(--color-bg-gradient);
+}
+
+html,
+body {
+  height: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
