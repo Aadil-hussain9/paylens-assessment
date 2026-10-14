@@ -1,0 +1,34 @@
+spring:
+  application:
+    name: payLens
+  datasource:
+    url: ${PAYLENS_DATASOURCE_URL:jdbc:postgresql://localhost:5432/paylens}
+    username: ${PAYLENS_DATASOURCE_USERNAME:paylens}
+    password: ${PAYLENS_DATASOURCE_PASSWORD:paylens}
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 2
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        format_sql: false
+        default_schema: public
+  flyway:
+    enabled: true
+    default-schema: public
+    schemas: public
+    locations: classpath:db/migration
+
+paylens:
+  analytics:
+    reporting-currency: USD
+  web:
+    cors:
+      allowed-origin: ${PAYLENS_WEB_CORS_ALLOWED_ORIGIN:http://localhost:4200}
+  employee:
+    seed:
+      enabled: false
